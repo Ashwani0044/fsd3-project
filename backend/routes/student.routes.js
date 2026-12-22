@@ -33,6 +33,7 @@ router.get("/:id", async (req, res) => {
   }
 });
 
+// to put by id
 router.put("/:id", async (req, res) => {
   try {
     const student = await Student.findByIdAndUpdate(req.params.id, req.body, {
